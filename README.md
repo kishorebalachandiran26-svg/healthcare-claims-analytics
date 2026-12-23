@@ -30,19 +30,22 @@ Bring patient, admission, claim and billing data into one interactive dashboard 
 3. **Hospital Operations:** admission trends, doctor and department workload, length of stay
 4. **Financial Analysis:** department revenue, payments and pending balances
 
-## Screenshots
+## Dashboard pages
 
 ### Hospital Overview
-![Hospital Overview](screenshots/hospital-overview.png)
+<img width="980" height="564" alt="Hospital Overview" src="https://github.com/user-attachments/assets/873ae950-ad1d-4678-8f66-439dfbf5c84b" />
+
 
 ### Insurance Claims Analysis
-![Insurance Claims Analysis](screenshots/insurance-claims.png)
+<img width="976" height="561" alt="Insurance claim Analysis" src="https://github.com/user-attachments/assets/f443e241-2b13-43f5-b7e2-0dc398367b5b" />
+
 
 ### Hospital Operations
-![Hospital Operations](screenshots/hospital-operations.png)
+<img width="971" height="555" alt="Hospital Operations" src="https://github.com/user-attachments/assets/4caa90af-a5d4-46d2-b6fa-1ddb89cd6dfe" />
+
 
 ### Financial Analysis
-![Financial Analysis](screenshots/financial-analysis.png)
+<img width="955" height="561" alt="Financial Analysis" src="https://github.com/user-attachments/assets/c4d14156-ca2d-486d-89b9-b5386b506132" />
 
 ## Key Findings
 
