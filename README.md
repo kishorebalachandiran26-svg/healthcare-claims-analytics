@@ -7,6 +7,19 @@ End-to-End Data Analytics Project using MySQL and Power BI
 The Healthcare Claims & Hospital Operational Intelligence project focuses on analysing hospital operations, patient admissions, insurance claims, and financial performance using MySQL and Power BI.
 
 The objective is to transform healthcare data into meaningful business insights that help hospitals monitor operational efficiency, insurance claim performance, and revenue collection.
+## 📸 Dashboard Preview
+
+### 1. Hospital Overview
+![Hospital Overview]("C:\Users\acer\Downloads\Data Analysis Project\Screenshots\Hospital Overview.png")
+
+### 2. Insurance Claims Analysis
+![Insurance Claims]("C:\Users\acer\Downloads\Data Analysis Project\Screenshots\Insurance claim Analysis.png")
+
+### 3. Hospital Operations
+![Hospital Operations]("C:\Users\acer\Downloads\Data Analysis Project\Screenshots\Hospital Operations.png")
+
+### 4. Financial Analysis
+![Financial Analysis]("C:\Users\acer\Downloads\Data Analysis Project\Screenshots\Financial Analysis.png")
 
 🎯 Business Objectives
 
