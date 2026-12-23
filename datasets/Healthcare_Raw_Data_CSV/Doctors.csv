@@ -1,0 +1,31 @@
+Doctor_ID,Doctor_Name,Department,Experience_Years
+D001,Dr_01,Gastroenterology,18
+D002,Dr_02,Cardiology,7
+D003,Dr_03,Oncology,4
+D004,Dr_04,Oncology,21
+D005,Dr_05,Dermatology,30
+D006,Dr_06,Orthopedics,26
+D007,Dr_07,Oncology,18
+D008,Dr_08,Orthopedics,3
+D009,Dr_09,Dermatology,30
+D010,Dr_10,General Medicine,15
+D011,Dr_11,Oncology,10
+D012,Dr_12,Oncology,27
+D013,Dr_13,Orthopedics,23
+D014,Dr_14,Gastroenterology,23
+D015,Dr_15,General Medicine,10
+D016,Dr_16,Neurology,30
+D017,Dr_17,Oncology,15
+D018,Dr_18,General Medicine,17
+D019,Dr_19,General Medicine,23
+D020,Dr_20,Oncology,21
+D021,Dr_21,Neurology,6
+D022,Dr_22,General Medicine,10
+D023,Dr_23,General Medicine,12
+D024,Dr_24,Pediatrics,29
+D025,Dr_25,Cardiology,22
+D026,Dr_26,Oncology,12
+D027,Dr_27,Pediatrics,23
+D028,Dr_28,Gastroenterology,23
+D029,Dr_29,Pediatrics,13
+D030,Dr_30,Neurology,13
