@@ -1,52 +1,133 @@
-# healthcare-claims-analytics
-End-to-end healthcare analytics project using MySQL and Power BI to analyse hospital admissions, insurance claims and billing.
-# Healthcare Claims & Operational Intelligence
+🏥 Healthcare Claims & Hospital Operational Intelligence
 
-An analytics project using MySQL and Power BI to analyse hospital admissions, insurance claims and billing.
+End-to-End Data Analytics Project using MySQL and Power BI
 
-## Objective
+📌 Project Overview
 
-Bring patient, admission, claim and billing data into one interactive dashboard to monitor performance and support decisions.
+The Healthcare Claims & Hospital Operational Intelligence project focuses on analysing hospital operations, patient admissions, insurance claims, and financial performance using MySQL and Power BI.
 
-## Tools
+The objective is to transform healthcare data into meaningful business insights that help hospitals monitor operational efficiency, insurance claim performance, and revenue collection.
 
-- **MySQL** for data storage
-- **Power BI** for data modelling and visualisation
-- **DAX** for measures
+🎯 Business Objectives
 
-## Dataset
+- Analyse patient admissions and hospital operations.
+- Monitor insurance claim approvals and rejections.
+- Evaluate department-wise and doctor-wise performance.
+- Track hospital revenue, payments, and outstanding balances.
+- Identify monthly trends in admissions and revenue.
 
-| Table | Records | Description |
-|---|---|---|
-| Patients | 500 | Age, gender and city |
-| Doctors | 30 | Department and experience |
-| Insurance | 8 | Provider and plan type |
-| Admissions | 800 | Dates, type and length of stay |
-| Billing | 800 | Billed, paid and balance amounts |
-| Claims | 680 | Claim status, rejection reason and settlement |
+🛠️ Tools & Technologies
 
-## Dashboard Pages
+- MySQL – Data storage, querying, and analysis.
+- Power BI – Interactive dashboards and visualisation.
+- Microsoft Excel – Dataset preparation and management.
+- DAX – Calculated measures and KPIs.
+- Power Query – Data cleaning and transformation.
 
-1. **Hospital Overview:** patients, admissions, revenue and average treatment cost
-2. **Insurance Claims Analysis:** approvals, rejections and insurer comparison
-3. **Hospital Operations:** admission trends, doctor and department workload, length of stay
-4. **Financial Analysis:** department revenue, payments and pending balances
+📂 Project Structure
 
-## Key Findings
+healthcare-claims-analytics/
+│
+├── PowerBI/
+│   └── Power BI Dashboard Files
+│
+├── SQL/
+│   └── SQL Queries
+│
+├── Screenshots/
+│   └── Dashboard Screenshots
+│
+├── datasets/
+│   └── Healthcare Dataset Files
+│
+├── Healthcare_Claims_Intelligence_B_Kishore.pdf
+│
+└── README.md
 
-- Total billed is ₹6.14 crore, of which 61.4% has been paid and ₹2.37 crore is pending.
-- 74.1% of claims are approved, 14.6% rejected and 11.3% under review.
-- Policy Exclusion is the most common rejection reason (27 claims).
-- Oncology and General Medicine account for 48% of admissions.
-- The average length of stay is 5 days.
+📊 Dashboard Pages
 
-## How to Run
+1. Hospital Overview
 
-1. Run the SQL script in MySQL 8 to create the `healthcare_db` database.
-2. Open the `.pbix` file in Power BI Desktop.
-3. Under **Transform data > Data source settings**, update the MySQL server and credentials if needed.
-4. Click **Refresh**.
+- Total Patients
+- Total Admissions
+- Average Patient Age
+- Average Length of Stay
+- Total Revenue
+- Pending Amount
 
-## Author
+2. Insurance Claims Analysis
 
-**B.Kishore**
+- Total Claims
+- Approved Claims
+- Rejected Claims
+- Claim Rejection Rate
+- Insurance Provider Performance
+- Approved Claim Amount
+
+3. Hospital Operations
+
+- Department-wise Admissions
+- Doctor-wise Patient Count
+- Average Length of Stay
+- Monthly Admission Trends
+
+4. Financial Analysis
+
+- Total Billing Amount
+- Paid Amount vs Outstanding Balance
+- Department-wise Revenue
+- Monthly Revenue Trends
+
+🔍 Key Business Insights
+
+- Hospital admission trends help identify changes in patient demand.
+- Department-wise analysis highlights differences in operational workload.
+- Insurance claim analysis helps monitor approval and rejection performance.
+- Financial analysis provides visibility into collected revenue and outstanding balances.
+- Monthly trends support better operational and financial planning.
+
+🗄️ Database Tables
+
+The project uses the following tables:
+
+1. Patients
+2. Doctors
+3. Admissions
+4. Claims
+5. Insurance
+6. Billing
+
+⚙️ Project Workflow
+
+1. Prepared and organised healthcare datasets.
+2. Imported datasets into MySQL.
+3. Performed SQL queries for data analysis.
+4. Connected the data to Power BI.
+5. Cleaned and transformed data using Power Query.
+6. Created relationships between tables.
+7. Developed DAX measures for key performance indicators.
+8. Designed interactive dashboards to present business insights.
+
+💡 Skills Demonstrated
+
+- SQL Querying
+- Data Cleaning
+- Data Modelling
+- Data Analysis
+- DAX Calculations
+- Power BI Dashboard Development
+- Business Intelligence
+- Data Visualisation
+- Analytical Thinking
+
+👨‍💻 Author
+
+B. Kishore
+
+Aspiring Data Analyst
+
+Skills: MySQL | Power BI | Excel | Data Analytics
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository!
